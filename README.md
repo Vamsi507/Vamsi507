@@ -26,7 +26,7 @@ I’m a data and analytics professional with **5 years of industry experience**,
 ## 🚀 Selected Projects
 
 ### 1. Global Retail Enterprise Data Intelligence Platform
-**Currently building – Microsoft Fabric portfolio project**
+**Microsoft Fabric portfolio project** — [View repository](https://github.com/Vamsi507/Global-Retail-Enterprise-Data-Platform)
 
 An end-to-end retail analytics platform using a medallion architecture.
 
@@ -36,7 +36,7 @@ An end-to-end retail analytics platform using a medallion architecture.
 - Fabric Warehouse with sales, payments, inventory and budget facts.
 - E-commerce clickstream and finance budget analytics.
 
-*Project repository and implementation documentation will be published as the project is packaged for release.*
+*The repository includes architecture documentation, Gold PySpark build and validation scripts, Warehouse SQL checks, data model notes, source inventory and sample finance data.*
 
 ### 2. Building an E-Commerce Database
 [View repository](https://github.com/Vamsi507/Building-an-E-Commerce-Database)
